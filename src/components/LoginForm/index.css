@@ -1,0 +1,87 @@
+.login-bg-container {
+  background-color: #000000;
+  height: 100vh;
+  width: 100vw;
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.form-container {
+  background-color: #272727;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 400px;
+  height: 450px;
+  padding: 40px;
+  border-radius: 10px;
+  gap: 20px;
+}
+.website-logo-img {
+  height: 50px;
+  margin-bottom: 30px;
+}
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+.input-label {
+  color: #f8fafc;
+  font-family: 'Roboto';
+}
+.input-element {
+  font-family: 'Roboto';
+  color: #f8fafc;
+  background-color: transparent;
+  border: 1px solid #64748b;
+  border-radius: 5px;
+  height: 30px;
+  width: 100%;
+  padding: 10px;
+  outline: none;
+}
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #4f46e5;
+  color: #f8fafc;
+  font-family: 'Roboto';
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  cursor: pointer;
+  margin-bottom: 0px;
+}
+
+.err-msg {
+  font-family: 'Roboto';
+  color: #ff0b37;
+  align-self: flex-start;
+  margin-top: 0px;
+}
+@media (max-width: 500px) {
+  .login-bg-container {
+    background-color: #000000;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .form-container {
+    background-color: #272727;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 280px;
+    height: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,283 @@
+.jobs-bg-container {
+  background-color: #000000;
+  min-height: 100vh;
+  max-height: 100%;
+  width: 100%;
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+  flex-direction: row;
+  align-items: flex-start;
+}
+.profile-and-requirement-container {
+  width: 300px;
+  flex-shrink: 0;
+  padding: 20px;
+}
+
+.brake-line {
+  border: 1px solid #475569;
+  width: 100%;
+}
+
+.type-of-employment {
+  margin: 0px;
+  padding: 0px;
+}
+.type-of-employment-list-container {
+  padding: 0px;
+}
+.type-of-employment-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 20px;
+}
+.input-type {
+  list-style: none;
+  margin-bottom: 10px;
+}
+.checkbox {
+  outline: none;
+}
+.label-text {
+  font-family: 'Roboto';
+  color: white;
+}
+.search-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border: 1px solid #202020;
+  border-radius: 5px;
+  width: 300px;
+}
+.jobs-container {
+  padding: 20px;
+  flex-grow: 1;
+}
+.job-search-element {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 30px;
+  color: #ffffff;
+  font-family: 'Roboto';
+}
+.search-btn {
+  background-color: #202020;
+  height: 30px;
+  width: 40px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+.search-icon {
+  color: #cbd5e1;
+}
+.job-description {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0px;
+}
+.job-list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  background-color: #202020;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 100%;
+  max-width: 100%;
+}
+.img-heading-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.company-logo {
+  height: 60px;
+  width: 60px;
+}
+.title-rating-card {
+  padding: 0px;
+}
+.card-tile {
+  margin: 0px;
+  font-family: 'Roboto';
+  color: #f1f5f9;
+  font-size: 20px;
+}
+.rating-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.star-logo {
+  color: #fbbf24;
+}
+.rating {
+  font-family: 'Roboto';
+  color: #f1f5f9;
+  font-weight: bold;
+}
+.additional-info-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0px;
+}
+.location-job-type-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+.location-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+.location-icon {
+  color: #ffffff;
+  height: 20px;
+}
+.location {
+  font-family: 'Roboto';
+  color: #f1f5f9;
+}
+.package {
+  font-family: 'Roboto';
+  color: #f1f5f9;
+  font-size: 20px;
+}
+.description-heading {
+  font-family: 'Roboto';
+  color: #f1f5f9;
+  margin-bottom: 5px;
+}
+.description {
+  font-family: 'Roboto';
+  color: #f1f5f9;
+  margin-top: 5px;
+}
+.failure-view {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.failure-text {
+  font-family: 'Roboto';
+  color: #ffffff;
+}
+.failure-reason {
+  font-family: 'Roboto';
+  color: #ffffff;
+}
+.retry-btn {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+.loader-view {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.link-styles {
+  text-decoration: none;
+}
+
+@media (max-width: 500px) {
+  .jobs-bg-container {
+    background-color: #000000;
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+  }
+  .profile-and-requirement-container {
+    width: 100%;
+    flex-shrink: 0;
+    padding: 20px;
+  }
+  .search-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: 1px solid #202020;
+    border-radius: 5px;
+    width: 100%;
+  }
+}
+@media (min-width: 501px) {
+  .jobs-bg-container {
+    width: 100%;
+    padding: 10px;
+    gap: 5px;
+  }
+  .profile-and-requirement-container {
+    width: 40%;
+    flex-shrink: 0;
+    padding: 20px;
+  }
+  .search-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: 1px solid #202020;
+    border-radius: 5px;
+    width: 100%;
+  }
+  .jobs-container {
+    padding: 10px;
+    width: 60%;
+    flex-grow: 1;
+  }
+}
+@media (min-width: 850px) {
+  .jobs-bg-container {
+    background-color: #000000;
+    min-height: 100vh;
+    max-height: 100%;
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .profile-and-requirement-container {
+    width: 300px;
+    flex-shrink: 0;
+    padding: 20px;
+  }
+  .search-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: 1px solid #202020;
+    border-radius: 5px;
+    width: 300px;
+  }
+  .jobs-container {
+    padding: 20px;
+    flex-grow: 1;
+  }
+}

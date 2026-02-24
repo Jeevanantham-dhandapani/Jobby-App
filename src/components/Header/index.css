@@ -1,0 +1,119 @@
+.header-bg-container {
+  background-color: #202020;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.md-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.sm-container {
+  display: none;
+}
+.logo-btn {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+.website-logo {
+  height: 40px;
+}
+.content-container {
+  width: 53%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 15px;
+}
+.home-jobs {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+.content {
+  font-family: 'Roboto';
+  color: #ffffff;
+  cursor: pointer;
+}
+.home-header-link {
+  text-decoration: none;
+}
+.link-style {
+  text-decoration: none;
+}
+.header-list {
+  list-style: none;
+}
+.logout-btn {
+  background-color: #4f46e5;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #ffffff;
+  font-family: 'Roboto';
+  padding: 6px;
+}
+@media (max-width: 500px) {
+  .home-bg-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+    min-height: 100vh;
+    max-height: 100%;
+    background-size: cover;
+    margin: 0px;
+    margin-top: 0px;
+    padding: 15px;
+  }
+  .sm-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  .home-heading {
+    font-family: 'Roboto';
+    color: #ffffff;
+    margin-top: 0px;
+    width: 100%;
+    text-transform: capitalize;
+  }
+  .home-description {
+    font-family: 'Roboto';
+    color: #cbd5e1;
+    width: 100%;
+  }
+  .website-logo {
+    height: 30px;
+  }
+  .md-container {
+    display: none;
+  }
+  .logout-btn {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 0px;
+  }
+  .content-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+  }
+  .nav-icon {
+    height: 20px;
+    width: 20px;
+    color: #cbd5e1;
+  }
+}
